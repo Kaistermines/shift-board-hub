@@ -1,6 +1,6 @@
 {
   "name": "shift-board-hub",
-  "main": "worker 5.js",
+  "main": "worker 6.js",
   "compatibility_date": "2026-05-01",
   "workers_dev": true,
   "preview_urls": false,
